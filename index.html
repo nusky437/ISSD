@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISSD | Home</title>
+  <meta name="description" content="Institute of Software Skills Development (ISSD) offers professional IT training, software development education, and career-focused courses in Sri Lanka.">
+  <meta name="keywords" content="ISSD, Institute of Software Skills Development, IT courses Sri Lanka, software training, graphic design, web design">
+  <meta name="author" content="Institute of Software Skills Development">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/images.css">
+</head>
+
+
+<!-- WhatsApp Float Button -->
+<a href="https://wa.me/071 554 0123" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+    <path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.126 1.528 5.855L.057 23.428a.75.75 0 0 0 .921.921l5.573-1.471A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.891 0-3.667-.523-5.188-1.432l-.372-.22-3.862 1.02 1.02-3.738-.243-.386A9.943 9.943 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+  </svg>
+</a>
+<body>
+
+  <!-- ── Modals ── -->
+
+<!-- Terms and Conditions -->
+<div class="modal-overlay" id="modal-terms">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2>Terms and Conditions</h2>
+      <button class="modal-close" onclick="closeModal('modal-terms')">&times;</button>
+    </div>
+    <div class="modal-body">
+      <p class="modal-updated">Last updated: January 2026</p>
+
+      <h3>1. Acceptance of Terms</h3>
+      <p>By enrolling in any course at the Institute of Software Skills Development (ISSD), you agree to abide by these terms and conditions. Please read them carefully before registering.</p>
+
+      <h3>2. Course Enrollment</h3>
+      <p>Enrollment is confirmed only upon receipt of the full course fee. ISSD reserves the right to cancel or reschedule classes due to unforeseen circumstances, with prior notice to enrolled students.</p>
+
+      <h3>3. Student Conduct</h3>
+      <p>Students are expected to maintain professional conduct within the institute premises. Any form of misconduct, damage to institute property, or disruption to other students may result in immediate termination of enrollment without refund.</p>
+
+      <h3>4. Intellectual Property</h3>
+      <p>All course materials, notes, and content provided by ISSD are the intellectual property of the institute. Students may not reproduce, distribute, or sell these materials without written permission.</p>
+
+      <h3>5. Certification</h3>
+      <p>Certificates are awarded upon successful completion of the course and meeting the minimum attendance requirement of 80%. ISSD certificates are issued solely based on internal assessment and attendance records.</p>
+
+      <h3>6. Changes to Terms</h3>
+      <p>ISSD reserves the right to update these terms at any time. Continued enrollment after any changes constitutes acceptance of the updated terms.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Privacy Policy -->
+<div class="modal-overlay" id="modal-privacy">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2>Privacy Policy</h2>
+      <button class="modal-close" onclick="closeModal('modal-privacy')">&times;</button>
+    </div>
+    <div class="modal-body">
+      <p class="modal-updated">Last updated: January 2026</p>
+
+      <h3>1. Information We Collect</h3>
+      <p>ISSD collects personal information such as your name, contact number, email address, and address when you register for a course or submit an inquiry through our website.</p>
+
+      <h3>2. How We Use Your Information</h3>
+      <p>Your information is used solely for enrollment processing, communication regarding your course, certificate issuance, and relevant updates from ISSD. We do not use your data for unrelated marketing purposes.</p>
+
+      <h3>3. Data Sharing</h3>
+      <p>ISSD does not sell, rent, or share your personal information with third parties. Information may be shared only when required by law or with authorized government bodies for NVQ certification purposes.</p>
+
+      <h3>4. Data Security</h3>
+      <p>We take reasonable measures to protect your personal data from unauthorized access, loss, or misuse. Student records are stored securely and accessed only by authorized ISSD staff.</p>
+
+      <h3>5. Your Rights</h3>
+      <p>You have the right to request access to, correction of, or deletion of your personal data held by ISSD. To make a request, contact us at support@issd.lk.</p>
+
+      <h3>6. Contact</h3>
+      <p>For any privacy-related concerns, please reach out to us at <a href="mailto:support@issd.lk">support@issd.lk</a>.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Refund Policy -->
+<div class="modal-overlay" id="modal-refund">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2>Refund Policy</h2>
+      <button class="modal-close" onclick="closeModal('modal-refund')">&times;</button>
+    </div>
+    <div class="modal-body">
+      <p class="modal-updated">Last updated: January 2026</p>
+
+      <h3>1. General Policy</h3>
+      <p>ISSD maintains a strict <strong style="color:#8d1b1b;">no-refund policy</strong> once a course has commenced. We encourage prospective students to carefully review all course details before enrolling.</p>
+
+      <h3>2. Pre-Commencement Cancellation</h3>
+      <p>If a student wishes to withdraw before the course begins, a written request must be submitted to the institute. A partial refund of 50% of the course fee may be considered at the discretion of management.</p>
+
+      <h3>3. Course Cancellation by ISSD</h3>
+      <p>In the event that ISSD cancels a course prior to commencement, enrolled students will receive a full refund of the course fee paid. ISSD will not be liable for any additional costs incurred by the student.</p>
+
+      <h3>4. Transfers</h3>
+      <p>Students may request a transfer to a future batch of the same course without penalty, subject to availability. Transfer requests must be made at least 3 days before the course start date.</p>
+
+      <h3>5. No-Show Policy</h3>
+      <p>Students who do not attend without prior notice are not eligible for a refund or transfer. It is the student's responsibility to inform ISSD of any absence in advance.</p>
+    </div>
+  </div>
+</div>
+
+  <!-- Top Info Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <a href="tel:071 554 0123">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.42 2 2 0 0 1 3.6 1.26h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.84a16 16 0 0 0 6.29 6.29l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          071 554 0123
+        </a>
+        <a href="mailto:support@issd.lk">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          support@issd.lk
+        </a>
+      </div>
+      <div class="top-bar-right">
+        <a href="#" class="top-bar-social" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <!-- <a href="#" class="top-bar-social" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        </a> -->
+        <a href="#" class="top-bar-social" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Main navigation">
+        <a class="brand" href="index.html">
+          <img src="images/logo bgremove.png" alt="Institute of Software Skills Development logo">
+          <span></span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-menu" id="site-menu">
+          <a class="active" href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="courses.html">Courses</a>
+          <a href="updates.html">Our Updates</a>
+          <a href="downloads.html">Downloads</a>
+          <a href="contact.html">Contact</a>
+          <!-- <a href="others.html">Other</a> -->
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         HERO SECTION
+    ═══════════════════════════════════════════ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Professional IT Education for the Next Generation</p>
+          <h1>Institute of Software Skills Development</h1>
+          <p class="hero-tagline">Build Your Future with Professional IT Skills</p>
+          <p class="hero-text">ISSD is built around one simple promise: students should leave with real confidence, practical software skills, and a clearer direction for work and higher learning.From design learners to future software developers, ISSD gives students a professional environment to grow, practice, and prepare for the modern digital workplace.</p>
+          <div class="hero-mobile-visual">
+            <img
+              src="peoples.jpg"
+              alt="Students learning IT skills in a modern classroom"
+              class="hero-main-img"
+              loading="eager"
+            >
+          </div>
+          <p class="hero-text"></p><br>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="courses.html">View Courses</a>
+            <a class="btn btn-secondary" href="courses.html#application-form">Apply Now</a>
+          </div><br>
+          <form class="search-shell" action="#" method="get" aria-label="Certificate search">
+            <label for="certificate-id" class="eyebrow">Certificate Verification</label>
+            <div class="search-row">
+              <input id="certificate-id" name="certificate-id" type="text" placeholder="Enter Certificate ID">
+              <button class="btn btn-primary" type="submit">Search</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="hero-visual">
+          <div class="hero-img-wrapper">
+            <img
+              src="peoples.jpg"
+              alt="Students learning IT skills in a modern classroom"
+              class="hero-main-img"
+              loading="eager"
+            >
+                  <!-- <div class="placement-badge">
+  🎓 <br>After completing the courses,<br> internship and work placement arrangements will be provided.
+</div> -->
+
+            <!-- <div class="hero-badge hero-badge-1"> -->
+              <!-- <span class="badge-icon">🎓</span> -->
+              <!-- <div>
+                <strong>Career-Focused</strong>
+                <span>Practical programs</span>
+              </div> -->
+            </div>
+            <div class="hero-badge hero-badge-2">
+              <span class="badge-icon">💼</span>
+              <div>
+                <strong>Internship Ready</strong>
+                <span>Work placement support</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+ 
+
+    <!-- Placement Banner Divider -->
+    <!-- <div class="placement-divider">
+      <div class="placement-divider-inner">
+        <div class="placement-divider-icon">🎓</div>
+        <p> <strong>After completing the courses,internship and work placement arrangements will be provided.</strong></p>
+      </div>
+    </div> -->
+
+    
+
+    <!-- ═══════════════════════════════════════════
+         STATS BANNER
+    ═══════════════════════════════════════════ -->
+    <!-- <section class="stats-banner">
+      <div class="container stats-grid">
+        <div class="stat-card">
+          <strong>500+</strong>
+          <span>Students Trained</span>
+        </div>
+        <div class="stat-card">
+          <strong>4</strong>
+          <span>Course Pathways</span>
+        </div>
+        <div class="stat-card">
+          <strong>95%</strong>
+          <span>Completion Rate</span>
+        </div>
+        <div class="stat-card">
+          <strong>10+</strong>
+          <span>Industry Partners</span>
+        </div>
+      </div>
+    </section> -->
+
+    
+
+ 
+    <!-- ═══════════════════════════════════════════
+         WHY ISSD SECTION
+    ═══════════════════════════════════════════ -->
+    <section class="section">
+      <div class="container editorial-grid">
+        <div class="text-block">
+          <p class="eyebrow">Why ISSD</p>
+          <h2>A professional learning environment built for real results</h2><br>
+          <div class="why-mobile-image">
+            <img
+              src="whitescreen.jpg"
+              alt="Students collaborating on software projects"
+              class="section-img rounded-img"
+              loading="lazy"
+            >
+          </div>
+          <p>ISSD stands out by combining disciplined teaching, accessible course pathways, and a public image that feels trustworthy for students, parents, and institutional partners.</p><br>
+          <p class="quote-strip">"Students need a place that feels serious, current, and supportive from the first page they visit."</p>
+          <div class="stat-line">
+            <div>
+              <strong>3</strong>
+              <span>Focused course pathways</span>
+            </div>
+            <div>
+              <strong>IT</strong>
+              <span>Creative and software-oriented skills</span>
+            </div>
+            <div>
+              <strong>Path</strong>
+              <span>Study → Internship → Work placement</span>
+            </div>
+          </div>
+        </div>
+        <div class="image-frame">
+          <img
+            src="whitescreen.jpg"
+            alt="Students collaborating on software projects"
+            class="section-img rounded-img"
+            loading="lazy"
+          >
+        </div>
+      </div>
+    </section>
+
+    
+ 
+
+    <!-- ═══════════════════════════════════════════
+         COURSES HIGHLIGHT SECTION
+    ═══════════════════════════════════════════ -->
+    <section class="section section-soft home-courses-section">
+      <div class="container">
+        <div class="section-heading-center">
+          <!-- <p class="eyebrow">What We Offer</p> -->
+          <!-- <h2>Our Course Pathways</h2> -->
+          <!-- <p class="section-sub">Career-focused programs designed to get you job-ready</p> -->
+        </div>
+        <div class="courses-grid">
+
+          <div class="course-card">
+            <div class="course-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=500&q=80"
+                alt="Software development course"
+                loading="lazy"
+              >
+            </div>
+            <div class="course-card-body">
+              <!-- <span class="course-tag">Development</span> -->
+              <h3>Software Development</h3>
+              <p>Learn programming fundamentals, web development, and application building with hands-on projects.</p>
+              <a href="courses.html" class="course-link"></a>
+            </div>
+          </div>
+
+          <div class="course-card">
+            <div class="course-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=500&q=80"
+                alt="Graphic design course"
+                loading="lazy"
+              >
+            </div>
+            <div class="course-card-body">
+              <!-- <span class="course-tag">Design</span> -->
+              <h3>Graphic Design</h3>
+              <p>Master industry tools like Photoshop, Illustrator, and CorelDRAW for professional design work.</p>
+              <!-- <a href="courses.html" class="course-link">Learn More →</a> -->
+            </div>
+          </div>
+
+          <div class="course-card">
+            <div class="course-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=500&q=80"
+                alt="Web design course"
+                loading="lazy"
+              >
+            </div>
+            <div class="course-card-body">
+              <!-- <span class="course-tag">Web</span> -->
+              <h3>Web Design</h3>
+              <p>Build responsive, modern websites using HTML, CSS, JavaScript, and popular frameworks.</p>
+              <!-- <a href="courses.html" class="course-link">Learn More →</a> -->
+            </div>
+          </div>
+
+          <!-- <div class="course-card">
+            <div class="course-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=500&q=80"
+                alt="IT fundamentals course"
+                loading="lazy"
+              >
+            </div> -->
+            <!-- <div class="course-card-body">
+              <span class="course-tag">Fundamentals</span>
+              <h3>IT Essentials</h3>
+              <p>Start your IT journey with computer fundamentals, networking basics, and office productivity tools.</p>
+              <a href="courses.html" class="course-link">Learn More →</a>
+            </div> -->
+          </div>
+
+        </div>
+        <div class="section-cta">
+          <!-- <a class="btn btn-primary" href="courses.html">View All Courses</a> -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ABOUT / OFFICIAL PRESENCE SECTION
+    ═══════════════════════════════════════════ -->
+    <section class="section home-environment-section">
+      <div class="container split-spotlight">
+        <div class="page-visual">
+          <img
+            src="students.jpg"
+            alt="Modern computer lab environment at ISSD"
+            class="section-img rounded-img"
+            loading="lazy"
+          >
+        </div>
+        <div class="text-block">
+          <p class="eyebrow">Our Environment</p>
+          <h2>A modern lab built for hands-on learning</h2>
+          <div class="environment-mobile-image">
+            <img
+              src="students.jpg"
+              alt="Modern computer lab environment at ISSD"
+              class="section-img rounded-img"
+              loading="lazy"
+            >
+          </div>
+          <p>ISSD students work in a fully equipped computer lab with up-to-date hardware and software. Every session is guided, practical, and focused on skills that matter in the real workplace.</p>
+          <p>The institute maintains a professional learning atmosphere — structured sessions, qualified instructors, and a curriculum that reflects current industry standards.</p>
+          <div class="feature-list">
+            <div class="feature-item">
+              <span class="feature-icon">✓</span>
+              <span>Modern computer lab with licensed software</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✓</span>
+              <span>Qualified and experienced instructors</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✓</span>
+              <span>Flexible batch timings — morning & evening</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✓</span>
+              <span>Certificate upon successful completion</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         TESTIMONIALS / STUDENTS
+    ═══════════════════════════════════════════ -->
+    <!-- <section class="section section-soft">
+      <div class="container">
+        <div class="section-heading-center">
+          <p class="eyebrow">Student Success</p>
+          <h2>What Our Students Say</h2>
+        </div>
+        <div class="testimonial-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&q=80" alt="Student" loading="lazy">
+            </div>
+            <p>"ISSD gave me the practical skills I needed to start my career in graphic design. The instructors were supportive and the projects were real-world focused."</p>
+            <strong>Ayesha Fernando</strong>
+            <span>Graphic Design Graduate</span>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Student" loading="lazy">
+            </div>
+            <p>"I joined ISSD with zero coding experience. After six months, I landed an internship at a local software company. The training made all the difference."</p>
+            <strong>Kavindu Perera</strong>
+            <span>Software Development Graduate</span>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-avatar">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Student" loading="lazy">
+            </div>
+            <p>"The web design course at ISSD was exactly what I needed. The curriculum was up to date and the environment was professional and motivating."</p>
+            <strong>Nimesha Silva</strong>
+            <span>Web Design Graduate</span>
+          </div>
+        </div>
+      </div>
+    </section> -->
+    
+
+    
+    <!-- ═══════════════════════════════════════════
+         CTA BANNER
+    ═══════════════════════════════════════════ -->
+    <!-- <section class="cta-banner">
+      <div class="container cta-inner">
+        <div class="cta-text">
+          <h2>Ready to start your IT career?</h2>
+          <p>Join hundreds of students who have built their skills at ISSD. Applications are open now.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-white" href="courses.html#application-form">Apply Now</a>
+          <a class="btn btn-outline-white" href="contact.html">Contact Us</a>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- ═══════════════════════════════════════════
+     INTERNSHIP & WORK PLACEMENT SECTION
+═══════════════════════════════════════════ -->
+<section class="section section-soft">
+  <div class="container placement-layout">
+
+    <!-- Left: Text -->
+    <div class="text-block">
+      <!-- <p class="eyebrow">Career Pathway</p> -->
+      <h2>From Learning to Working </h2>
+      <p>At ISSD, education doesn't stop at the classroom. After completing your course, we actively support you with internship placements and real-world work opportunities so your skills turn into a career.</p>
+
+      <div class="placement-steps">
+
+        <div class="placement-step">
+          <div class="placement-step-number">1</div>
+          <div>
+            <strong>Complete Your Course</strong>
+            <span>Gain practical, industry-relevant skills through hands-on training at ISSD.</span>
+          </div>
+        </div>
+
+        <div class="placement-step">
+          <div class="placement-step-number">2</div>
+          <div>
+            <strong>Internship Placement</strong>
+            <span>We connect you with partner companies for real-world internship experience.</span>
+          </div>
+        </div>
+
+        <div class="placement-step">
+          <div class="placement-step-number">3</div>
+          <div>
+            <strong>Work Placement Support</strong>
+            <span>Our team actively assists with job placement to launch your professional career.</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Right: Image -->
+<div class="placement-image-shell">
+  <img
+    src="trophy.jpg"
+    alt="Internship and work placement support at ISSD"
+    class="placement-image"
+    loading="lazy"
+  >
+</div>
+  </div>
+</section>
+
+    <!-- ═══════════════════════════════════════════
+         CTA BANNER
+         CHANGED: added poster image on left side
+    ═══════════════════════════════════════════ -->
+    <section class="cta-banner">
+  <div class="container cta-inner cta-centered">
+    <div class="cta-text">
+      <h2>Ready to start your IT career?</h2>
+      <p>ISSD Applications are open now.</p>
+    </div>
+    <div class="cta-actions">
+      <a class="btn btn-white" href="courses.html#application-form">Apply Now</a>
+      <a class="btn btn-outline-white" href="contact.html">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+
+  </main>
+
+  
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+
+    <!-- 1. Logo -->
+    <div>
+      <a class="brand brand-footer" href="index.html">
+        <img src="images/logo bgremove.png" alt="ISSD footer logo">
+      </a>
+    </div>
+
+    <!-- 2. Quick Links -->
+    <div>
+      <h3>Quick Links</h3>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="updates.html">Our Updates</a>
+        <a href="downloads.html">Downloads</a>
+      </div>
+    </div>
+
+ <div>
+  <h3>Others</h3>
+  <div class="footer-links">
+    <a href="#" onclick="openModal('modal-terms')">Terms and Conditions</a>
+    <a href="#" onclick="openModal('modal-privacy')">Privacy Policy</a>
+    <a href="#" onclick="openModal('modal-refund')">Refund Policy</a>
+  </div>
+</div>
+
+    <!-- 4. Contact -->
+    <div>
+      <h3>Contact</h3>
+      <p><a href="mailto:support@issd.lk">support@issd.lk</a></p>
+      <p><a href="tel:071 554 0123">071 554 0123</a></p>
+      <p>Jaffna, Sri Lanka</p>
+    </div>
+
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>© 2026 Institute of Software Skills Development | All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

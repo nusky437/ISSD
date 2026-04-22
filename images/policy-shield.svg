@@ -1,0 +1,18 @@
+<svg width="1200" height="860" viewBox="0 0 1200 860" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="860" rx="44" fill="#EEF5F4"/>
+  <rect x="170" y="112" width="860" height="636" rx="40" fill="white"/>
+  <path d="M600 243L787 319V457C787 555 713 642 600 678C487 642 413 555 413 457V319L600 243Z" fill="url(#shield)"/>
+  <path d="M535 452L579 496L671 399" stroke="white" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="226" y="177" width="204" height="28" rx="14" fill="#B7D8D7"/>
+  <rect x="226" y="228" width="272" height="22" rx="11" fill="#D8E9E8"/>
+  <rect x="226" y="268" width="246" height="22" rx="11" fill="#D8E9E8"/>
+  <rect x="760" y="177" width="214" height="28" rx="14" fill="#B7D8D7"/>
+  <rect x="702" y="228" width="272" height="22" rx="11" fill="#D8E9E8"/>
+  <rect x="730" y="268" width="244" height="22" rx="11" fill="#D8E9E8"/>
+  <defs>
+    <linearGradient id="shield" x1="413" y1="243" x2="787" y2="678" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2F6F73"/>
+      <stop offset="1" stop-color="#153F52"/>
+    </linearGradient>
+  </defs>
+</svg>
